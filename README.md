@@ -1,32 +1,56 @@
 # Privacy Policy
 
-**Last Updated: 15 September 2026**
+**Last updated: 31 December 2026**
 
-This privacy policy governs your use of the software application Card Scores ("Application") for mobile devices. 
+This policy covers the Game Scores app for iPhone, iPad and Apple TV.
 
-## 1. Information Collection and Use
+## In short
 
-### User Provided Information 
-The Application does not require users to create an account or provide any personal information (such as your name, email address, or phone number) to use its core features. If you contact us for support, we will only use your email address to respond to your inquiry.
+Game Scores has no accounts, ads, analytics or tracking. The developer cannot see your games, players or photos.
 
-### Automatically Collected Information 
-The Application may collect certain information automatically, including, but not limited to:
-* The type of mobile device you use
-* Your mobile operating system (e.g., iOS)
-* Anonymous usage statistics or crash logs managed securely through Apple TestFlight / App Store Connect.
+## What the app stores
 
-## 2. Data Retention Policy
-We do not store or retain personal data on any external servers. Any data or preferences generated within the Application remain stored locally on your device.
+- **Games and players:** the names, avatars, scores and rules you enter. They are stored on your device. If you use iCloud, they also sync between your own devices through your private iCloud database, which the developer cannot read.
+- **People you have shared a game with:** their names, and the keys that let their devices join again. These stay in your device's Keychain and do not sync. The app forgets people you have not joined for a year.
+- **Settings:** your choices in the app, and your own avatar. These stay on your device.
 
-## 3. Third-Party Access
-We do not sell, trade, or otherwise transfer your data to outside parties. We only share anonymous, aggregated data with Apple services (TestFlight/App Store Connect) for the sole purpose of monitoring app performance and crashes.
+The Apple TV app shows a nearby game and does not save it. It only keeps its settings and the people you let it remember.
 
-## 4. Children’s Privacy
-The Application does not knowingly solicit data from or market to children under the age of 13. If you believe we have inadvertently collected any information, please contact us so we can promptly delete it.
+## Sharing with nearby devices
 
-## 5. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this page.
+When you share or join a game, the devices connect directly over the local network, without a server of ours. The connection is encrypted. People at the table receive the game's name, player names, avatars, scores and rules. They can keep a copy on their device, which you cannot delete for them.
 
-## 6. Contact Us
-If you have any questions regarding privacy while using the Application, please contact us via email at:
+## Camera and photos
+
+The app uses the camera only when you scan a code to join a game, or take a photo to make an avatar that looks like you. You can also choose a photo from your library. The photo is examined on your device, including by Apple's on-device model if your device has it. It is never saved by the app or sent anywhere. Only the avatar is kept.
+
+## Information from Apple
+
+Apple may give the developer crash reports and usage statistics, depending on your device's privacy settings. If you test the app through TestFlight, Apple also shares your crash reports and any feedback you send. These help to fix problems. [Apple's privacy policy](https://www.apple.com/legal/privacy/) covers how Apple handles this information.
+
+We do not sell your data or share it with anyone else.
+
+## Keeping and deleting your data
+
+Your games and players stay until you delete them.
+
+- **Games and players:** delete them, then empty the Recycle Bin in Settings.
+- **Remembered people:** use Forget Everyone in Settings > Remembered People, or on the Apple TV. Do this before you delete the app, because the Keychain can keep them.
+- **Everything in iCloud:** delete the Game Scores data in your device's iCloud storage settings.
+- **Permissions:** turn off the camera or local network for Game Scores in your device's Settings at any time.
+
+## Contacting us
+
+If you email us, we use your address and message only to reply. Ask us at any time to delete them.
+
+## Children
+
+The app does not collect personal information from anyone, including children.
+
+## Changes
+
+If this policy changes, we will update this page and the date at the top.
+
+## Contact
+
 mattcroxson+gamescores@gmail.com
