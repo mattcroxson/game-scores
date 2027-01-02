@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: 31 December 2026**
+**Last updated: 2 January 2027**
 
 This policy covers the Game Scores app for iPhone, iPad and Apple TV.
 
@@ -18,7 +18,7 @@ The Apple TV app shows a nearby game and does not save it. It only keeps its set
 
 ## Sharing with nearby devices
 
-When you share or join a game, the devices connect directly over the local network, without a server of ours. The connection is encrypted. People at the table receive the game's name, player names, avatars, scores and rules. They can keep a copy on their device, which you cannot delete for them.
+When you share or join a game, the devices connect directly over the local network, without a server of ours. The connection is encrypted. People at the table receive the game's name, player names, avatars, scores and rules. They can keep a copy on their device, which you cannot delete for them. If you share your avatar, the host can also save it for you in their list of players, show it in later games, even when you aren't there, and sync it between their own devices through their private iCloud database. If your device remembers the host, it shares your avatar with them again in later games until you stop sharing it. If you stop during a shared game, the host's device also removes the saved avatar if it remembers yours. Otherwise the host may still have it.
 
 ## Camera and photos
 
