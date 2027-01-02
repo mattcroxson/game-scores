@@ -2,7 +2,7 @@
 
 **Last updated: 2 January 2027**
 
-This policy covers the Game Scores app for iPhone, iPad and Apple TV.
+This policy covers the Game Scores app for iPhone, iPad, Apple Watch and Apple TV.
 
 ## In short
 
@@ -16,13 +16,21 @@ Game Scores has no accounts, ads, analytics or tracking. The developer cannot se
 
 The Apple TV app shows a nearby game and does not save it. It only keeps its settings and the people you let it remember.
 
+The Apple Watch app gets names and scores from your own iPhone, and sends the scores you enter back to it. It does not save them.
+
 ## Sharing with nearby devices
 
 When you share or join a game, the devices connect directly over the local network, without a server of ours. The connection is encrypted. People at the table receive the game's name, player names, avatars, scores and rules. They can keep a copy on their device, which you cannot delete for them. If you share your avatar, the host can also save it for you in their list of players, show it in later games, even when you aren't there, and sync it between their own devices through their private iCloud database. If your device remembers the host, it shares your avatar with them again in later games until you stop sharing it. If you stop during a shared game, the host's device also removes the saved avatar if it remembers yours. Otherwise the host may still have it.
 
 ## Camera and photos
 
-The app uses the camera only when you scan a code to join a game, or take a photo to make an avatar that looks like you. You can also choose a photo from your library. The photo is examined on your device, including by Apple's on-device model if your device has it. It is never saved by the app or sent anywhere. Only the avatar is kept.
+The app uses the camera only when you scan a code to join a game, take a photo to make an avatar that looks like you, or take a photo of your cards to count their points. You can also choose a photo from your library. Photos are examined only on your device. For an avatar, this can include Apple's on-device model if your device has it. Photos are never saved by the app or sent anywhere. Only the avatar you make, or the score you enter, is kept.
+
+## Siri and Spotlight
+
+You can find your games with Spotlight and ask Siri about them. For this, the app adds the kind of game and its date to your device's search index. If you turn on Names in Spotlight in Settings, it also adds the names of your players, games and your own kinds of game. This is off unless you turn it on, and turning it off takes the names out again. Copies of games that other people shared with you are never added.
+
+When you ask Siri about scores, the answer can include player names, even if Names in Spotlight is off. Siri then only answers on an unlocked device. Apple handles what you ask Siri, as its privacy policy describes. The developer receives none of this.
 
 ## Information from Apple
 
@@ -35,7 +43,7 @@ We do not sell your data or share it with anyone else.
 Your games and players stay until you delete them.
 
 - **Games and players:** delete them, then empty the Recycle Bin in Settings.
-- **Remembered people:** use Forget Everyone in Settings > Remembered People, or on the Apple TV. Do this before you delete the app, because the Keychain can keep them.
+- **Remembered people:** on iPhone and iPad, use Forget All Phones in Settings > People. On the Apple TV, use Forget Everyone. Do this before you delete the app, because the Keychain can keep them.
 - **Everything in iCloud:** delete the Game Scores data in your device's iCloud storage settings.
 - **Permissions:** turn off the camera or local network for Game Scores in your device's Settings at any time.
 
