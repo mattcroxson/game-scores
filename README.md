@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: 2 January 2027**
+**Last updated: 3 January 2027**
 
 This policy covers the Game Scores app for iPhone, iPad, Apple Watch and Apple TV.
 
@@ -11,8 +11,12 @@ Game Scores has no accounts, ads, analytics or tracking. The developer cannot se
 ## What the app stores
 
 - **Games and players:** the names, avatars, scores and rules you enter. They are stored on your device. If you use iCloud, they also sync between your own devices through your private iCloud database, which the developer cannot read.
+- **Paused games:** the note you write and whose turn is next. They are saved with the game, and sync in the same way.
+- **Games you joined:** your own result in a finished game on someone else's device, with the game's name and date, so that it counts in your statistics. It never includes the other players' names or scores. It is stored on your device and, if you use iCloud, in your private iCloud database. If you choose Don't Count, the app keeps only a code for the game and that choice.
 - **People you have shared a game with:** their names, and the keys that let their devices join again. These stay in your device's Keychain and do not sync. The app forgets people you have not joined for a year.
 - **Settings:** your choices in the app, and your own avatar. These stay on your device.
+
+You can export your finished games as a spreadsheet. The file has no player names, and goes only where you choose to share it.
 
 The Apple TV app shows a nearby game and does not save it. It only keeps its settings and the people you let it remember.
 
@@ -24,7 +28,7 @@ When you share or join a game, the devices connect directly over the local netwo
 
 ## Camera and photos
 
-The app uses the camera only when you scan a code to join a game, take a photo to make an avatar that looks like you, or take a photo of your cards to count their points. You can also choose a photo from your library. Photos are examined only on your device. For an avatar, this can include Apple's on-device model if your device has it. Photos are never saved by the app or sent anywhere. Only the avatar you make, or the score you enter, is kept.
+The app uses the camera only when you scan a code to join a game, take a photo to make an avatar that looks like you, take a photo of your cards to count their points, or take a photo of a game that you pause. You can also choose a photo from your library. Photos are examined only on your device. For an avatar, this can include Apple's on-device model if your device has it. The app never sends photos anywhere, and saves only the photo of a paused game. That photo is encrypted, stays on your device, and is not in iCloud or your backups. The app deletes it after the next new round, or when you finish or delete the game. From other photos, only the avatar you make, or the score you enter, is kept.
 
 ## Siri and Spotlight
 
